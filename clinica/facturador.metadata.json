@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"be703db737934c7cace3c1e19f97ee57","collectionName":"facturador","type":"collection"}
